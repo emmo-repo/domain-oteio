@@ -9,15 +9,15 @@
 @base <https://w3id.org/emmo/domain/oteio#> .
 
 <https://w3id.org/emmo/domain/oteio/pipeline> rdf:type owl:Ontology ;
-    owl:versionIRI <https://w3id.org/emmo/domain/oteio/0.4.0/pipeline> ;
-    owl:imports <https://w3id.org/emmo/domain/oteio/0.4.0/oteio-dependencies> ;
+    owl:versionIRI <https://w3id.org/emmo/domain/oteio/0.3.0/pipeline> ;
+    owl:imports <https://w3id.org/emmo/domain/oteio/0.3.0/dependencies> ;
     dcterms:abstract "An EMMO-based ontology providing a semantic description of OTEAPI pipelines." ;
     dcterms:author
         "Jesper Friis, SINTEF" ,
         "Thomas F. Hagelien, SINTEF" ,
         "Treesa Rose Joseph, SINTEF" ;
     dcterms:title "Pipeline Application Ontology" ;
-    owl:versionInfo "0.4.0" .
+    owl:versionInfo "0.3.0" .
 
 #################################################################
 #    Annotation properties

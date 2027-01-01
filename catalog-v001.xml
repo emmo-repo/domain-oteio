@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
   <group id="Folder Repository, directory=, recursive=true, Auto-Update=false, version=2" prefer="public" xml:base="">
-    <uri name="http://emmo.info/oteio/0.3.0"                uri="./oteio.ttl"/>
-    <uri name="http://emmo.info/oteio/0.3.0/pipeline"       uri="./pipeline.ttl"/>
-    <uri name="http://emmo.info/oteio/0.3.0/oteapi"         uri="./oteapi.ttl"/>
+    <uri name="https://w3id.org/emmo/domain/oteio/0.3.0"                uri="./oteio.ttl"/>
+    <uri name="https://w3id.org/emmo/domain/oteio/0.3.0/pipeline"       uri="./pipeline.ttl"/>
+    <uri name="https://w3id.org/emmo/domain/oteio/0.3.0/oteapi"         uri="./oteapi.ttl"/>
 
-    <uri name="http://emmo.info/oteio/0.3.0/dependencies"   uri="./oteio-dependencies.ttl"/>
+    <uri name="https://w3id.org/emmo/domain/oteio/0.3.0/dependencies"   uri="./oteio-dependencies.ttl"/>
+
   </group>
 </catalog>

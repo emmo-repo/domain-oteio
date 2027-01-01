@@ -2,7 +2,7 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 
 <https://w3id.org/emmo/domain/oteio/dependencies> a owl:Ontology ;
-    owl:versionIRI <https://w3id.org/emmo/domain/oteio/0.4.0/dependencies> ;
+    owl:versionIRI <https://w3id.org/emmo/domain/oteio/0.3.0/dependencies> ;
     owl:imports
         <https://w3id.org/emmo/1.0.4/disciplines/computerscience> ,
         <https://w3id.org/emmo/1.0.4/reference/workflow> ,

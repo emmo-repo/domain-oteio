@@ -11,12 +11,12 @@
 @base <https://w3id.org/emmo/domain/oteio#> .
 
 <https://w3id.org/emmo/domain/oteio/oteapi> rdf:type owl:Ontology ;
-                                 owl:versionIRI <https://w3id.org/emmo/domain/oteio/0.4.0/oteapi> ;
+                                 owl:versionIRI <https://w3id.org/emmo/domain/oteio/0.3.0/oteapi> ;
                                  dcterms:creator "Daniel Marchand, SINTEF" ,
                                                  "Jesper Friis, SINTEF" ,
                                                  "Thomas F. Hagelien, SINTEF" ,
                                                  "Treesa Rose Joseph, SINTEF" ;
-                                 owl:versionInfo "0.4.0" .
+                                 owl:versionInfo "0.3.0" .
 
 #################################################################
 #    Annotation properties
