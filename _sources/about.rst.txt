@@ -1,0 +1,15 @@
+=====
+oteio
+=====
+
+:Ontology IRI: `https://w3id.org/emmo/domain/oteio <https://w3id.org/emmo/domain/oteio>`__
+:Namespace: https://w3id.org/emmo/domain/oteio#
+:Version IRI: `https://w3id.org/emmo/domain/0.3.0/oteio <https://w3id.org/emmo/domain/0.3.0/oteio>`__
+:Version Info: 0.3.0
+:Creator:
+
+   - Francesca Lønstad Bleken, SINTEF
+   - Jesper Friis, SINTEF
+   - Thomas F. Hagelien, SINTEF
+   - Treesa Rose Joseph, SINTEF
+

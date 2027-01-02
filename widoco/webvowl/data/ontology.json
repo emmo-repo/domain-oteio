@@ -1,0 +1,40 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "undefined" ],
+    "baseIris" : [ "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema" ],
+    "iri" : "https://w3id.org/emmo/domain/oteio#",
+    "version" : "0.3.0",
+    "author" : [ "Thomas F. Hagelien, SINTEF", "Treesa Rose Joseph, SINTEF", "Francesca Lønstad Bleken, SINTEF", "Jesper Friis, SINTEF" ],
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Thomas F. Hagelien, SINTEF",
+        "type" : "label"
+      }, {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Treesa Rose Joseph, SINTEF",
+        "type" : "label"
+      }, {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Jesper Friis, SINTEF",
+        "type" : "label"
+      }, {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Francesca Lønstad Bleken, SINTEF",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "0.3.0",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ]
+}

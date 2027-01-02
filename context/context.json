@@ -1,0 +1,282 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "oteio": "https://w3id.org/emmo/domain/oteio#",
+    "accessKey": {
+      "@id": "https://w3id.org/emmo/domain/oteio#accessKey",
+      "@type": "@id"
+    },
+    "accessRights": {
+      "@id": "https://w3id.org/emmo/domain/oteio#accessRights",
+      "@type": "@id"
+    },
+    "accessService": {
+      "@id": "https://w3id.org/emmo/domain/oteio#accessService",
+      "@type": "@id"
+    },
+    "accessUrl": {
+      "@id": "https://w3id.org/emmo/domain/oteio#accessUrl",
+      "@type": "@id"
+    },
+    "agraphHost": {
+      "@id": "https://w3id.org/emmo/domain/oteio#agraphHost",
+      "@type": "@id"
+    },
+    "agraphPassword": {
+      "@id": "https://w3id.org/emmo/domain/oteio#agraphPassword",
+      "@type": "@id"
+    },
+    "agraphPort": {
+      "@id": "https://w3id.org/emmo/domain/oteio#agraphPort",
+      "@type": "@id"
+    },
+    "agraphUser": {
+      "@id": "https://w3id.org/emmo/domain/oteio#agraphUser",
+      "@type": "@id"
+    },
+    "cacheDir": {
+      "@id": "https://w3id.org/emmo/domain/oteio#cacheDir",
+      "@type": "@id"
+    },
+    "condition": {
+      "@id": "https://w3id.org/emmo/domain/oteio#condition",
+      "@type": "@id"
+    },
+    "configuration": {
+      "@id": "https://w3id.org/emmo/domain/oteio#configuration",
+      "@type": "@id"
+    },
+    "description": {
+      "@id": "https://w3id.org/emmo/domain/oteio#description",
+      "@type": "@id"
+    },
+    "downloadUrl": {
+      "@id": "https://w3id.org/emmo/domain/oteio#downloadUrl",
+      "@type": "@id"
+    },
+    "due": {
+      "@id": "https://w3id.org/emmo/domain/oteio#due",
+      "@type": "@id"
+    },
+    "expireTime": {
+      "@id": "https://w3id.org/emmo/domain/oteio#expireTime",
+      "@type": "@id"
+    },
+    "filterType": {
+      "@id": "https://w3id.org/emmo/domain/oteio#filterType",
+      "@type": "@id"
+    },
+    "functionType": {
+      "@id": "https://w3id.org/emmo/domain/oteio#functionType",
+      "@type": "@id"
+    },
+    "hasBeginFilter": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasFirstFilter",
+      "@type": "@id"
+    },
+    "hasDictionaryKey": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasDictionaryKey",
+      "@type": "@id"
+    },
+    "hasDictionaryValue": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasDictionaryValue",
+      "@type": "@id"
+    },
+    "hasEndFilter": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasLastFilter",
+      "@type": "@id"
+    },
+    "hasFilter": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasFilter",
+      "@type": "@id"
+    },
+    "hasImplementation": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasImplementation",
+      "@type": "@id"
+    },
+    "hasKeyValuePair": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasKeyValuePair",
+      "@type": "@id"
+    },
+    "hasNextFilter": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasNextFilter",
+      "@type": "@id"
+    },
+    "hasProperty": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasProperty",
+      "@type": "@id"
+    },
+    "hashType": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hashType",
+      "@type": "@id"
+    },
+    "license": {
+      "@id": "https://w3id.org/emmo/domain/oteio#license",
+      "@type": "@id"
+    },
+    "limit": {
+      "@id": "https://w3id.org/emmo/domain/oteio#limit",
+      "@type": "@id"
+    },
+    "mappingType": {
+      "@id": "https://w3id.org/emmo/domain/oteio#mappingType",
+      "@type": "@id"
+    },
+    "mediaType": {
+      "@id": "https://w3id.org/emmo/domain/oteio#mediaType",
+      "@type": "@id"
+    },
+    "name": {
+      "@id": "https://w3id.org/emmo/domain/oteio#name",
+      "@type": "@id"
+    },
+    "prefixes": {
+      "@id": "https://w3id.org/emmo/domain/oteio#prefixes",
+      "@type": "@id"
+    },
+    "priority": {
+      "@id": "https://w3id.org/emmo/domain/oteio#priority",
+      "@type": "@id"
+    },
+    "publisher": {
+      "@id": "https://w3id.org/emmo/domain/oteio#publisher",
+      "@type": "@id"
+    },
+    "query": {
+      "@id": "https://w3id.org/emmo/domain/oteio#query",
+      "@type": "@id"
+    },
+    "repositoryName": {
+      "@id": "https://w3id.org/emmo/domain/oteio#repositoryName",
+      "@type": "@id"
+    },
+    "secret": {
+      "@id": "https://w3id.org/emmo/domain/oteio#secret",
+      "@type": "@id"
+    },
+    "tag": {
+      "@id": "https://w3id.org/emmo/domain/oteio#tag",
+      "@type": "@id"
+    },
+    "transformationType": {
+      "@id": "https://w3id.org/emmo/domain/oteio#transformationType",
+      "@type": "@id"
+    },
+    "triples": {
+      "@id": "https://w3id.org/emmo/domain/oteio#triples",
+      "@type": "@id"
+    },
+    "hasFilterConfigurationData": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasFilterConfigurationData",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "hasId": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasId",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "hasPypiPackageName": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasPypiPackageName",
+      "@type": "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "hasPythonFunctionName": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasPythonFunctionName",
+      "@type": "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "hasPythonModuleName": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasPythonModuleName",
+      "@type": "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "hasPythonPackageName": {
+      "@id": "https://w3id.org/emmo/domain/oteio#hasPythonPackageName",
+      "@type": "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "Configuration": {
+      "@id": "https://w3id.org/emmo/domain/oteio#Configuration",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DataCacheConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#DataCacheConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DataResourceStrategy": {
+      "@id": "https://w3id.org/emmo/domain/oteio#DataResourceStrategy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Dictionary": {
+      "@id": "https://w3id.org/emmo/domain/oteio#Dictionary",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DictionaryKey": {
+      "@id": "https://w3id.org/emmo/domain/oteio#DictionaryKey",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DictionaryValue": {
+      "@id": "https://w3id.org/emmo/domain/oteio#DictionaryValue",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Filter": {
+      "@id": "https://w3id.org/emmo/domain/oteio#Filter",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FilterConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#FilterConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FilterStrategy": {
+      "@id": "https://w3id.org/emmo/domain/oteio#FilterStrategy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FunctionConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#FunctionConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FunctionStrategy": {
+      "@id": "https://w3id.org/emmo/domain/oteio#FunctionStrategy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "GenericConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#GenericConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "KeyValuePair": {
+      "@id": "https://w3id.org/emmo/domain/oteio#KeyValuePair",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MappingConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#MappingConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MappingStrategy": {
+      "@id": "https://w3id.org/emmo/domain/oteio#MappingStrategy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Pipeline": {
+      "@id": "https://w3id.org/emmo/domain/oteio#Pipeline",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ResourceConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#ResourceConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SessionUpdate": {
+      "@id": "https://w3id.org/emmo/domain/oteio#SessionUpdate",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Strategy": {
+      "@id": "https://w3id.org/emmo/domain/oteio#Strategy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TransformationConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#TransformationConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TransformationStrategy": {
+      "@id": "https://w3id.org/emmo/domain/oteio#TransformationStrategy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TripleStoreConfig": {
+      "@id": "https://w3id.org/emmo/domain/oteio#TripleStoreConfig",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    }
+  }
+}

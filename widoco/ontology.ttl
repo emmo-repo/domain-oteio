@@ -1,0 +1,1753 @@
+@prefix : <https://w3id.org/emmo/domain/oteio#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://w3id.org/emmo/domain/oteio#> .
+
+<https://w3id.org/emmo/domain/oteio#> rdf:type owl:Ontology ;
+                                       owl:versionIRI <https://w3id.org/emmo/domain/0.3.0/oteio> ;
+                                       owl:imports <https://w3id.org/emmo/domain/oteio/0.3.0/oteapi> ,
+                                                   <https://w3id.org/emmo/domain/oteio/0.3.0/pipeline> ;
+                                       <http://purl.org/dc/terms/creator> "Francesca Lønstad Bleken, SINTEF" ,
+                                                                          "Jesper Friis, SINTEF" ,
+                                                                          "Thomas F. Hagelien, SINTEF" ,
+                                                                          "Treesa Rose Joseph, SINTEF" ;
+                                       owl:versionInfo "0.3.0" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+<http://purl.org/dc/terms/abstract> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://purl.org/dc/terms/accessRights> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://purl.org/dc/terms/author> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+<http://purl.org/dc/terms/contributor> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://purl.org/dc/terms/creator> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://purl.org/dc/terms/license> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://purl.org/dc/terms/publisher> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://purl.org/dc/terms/source> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://purl.org/dc/terms/title> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+rdfs:Resource rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+owl:qualifiedCardinality rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<http://www.w3.org/2004/02/skos/core#altLabel> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://www.w3.org/2004/02/skos/core#changeNote> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://www.w3.org/2004/02/skos/core#editorialNote> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://www.w3.org/2004/02/skos/core#example> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://www.w3.org/2004/02/skos/core#hiddenLabel> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://www.w3.org/2004/02/skos/core#prefLabel> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://www.w3.org/ns/dcat#accessService> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://www.w3.org/ns/dcat#accessUrl> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://www.w3.org/ns/dcat#downloadUrl> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://www.w3.org/ns/dcat#mediaType> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<http://www.w3.org/ns/locn#fullAddress> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://xmlns.com/foaf/0.1/logo> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://xmlns.com/foaf/0.1/mbox> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://xmlns.com/foaf/0.1/name> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<http://xmlns.com/foaf/0.1/workplaceHomepage> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://orcid.org/0000-0001-7815-6636> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0001-8869-3718> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0001-9189-2400> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0002-1560-809X> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0002-4181-2852> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0002-5417-6808> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0002-8758-6109> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0003-0514-9229> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0003-3805-8761> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0000-0003-4065-9742> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0009-0007-5850-6628> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://orcid.org/0009-0008-8009-5009> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://w3id.org/emmo#EMMC_ASBL> rdfs:isDefinedBy <https://w3id.org/emmo/contributors#> .
+
+
+<https://w3id.org/emmo#EMMO_005fb227_d68a_4c41_bbee_e20bdd69a0bc> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_008fd3b2_4013_451f_8827_52bceab11841> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_0154a22e_2fd3_460a_a245_408ddb414f09> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_01e5766d_dac3_4574_8a78_310de92a5c9d> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_0266ec8c_bd13_4c9c_be77_607498793ed3> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_02face50_43a1_40ce_a909_dfe54d5e186b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_03d4cd70_0d16_4403_b68c_d41a9117f981> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_0528e41d_edd2_49f9_bd2a_aeabdc215515> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_054af807_85cd_4a13_8eba_119dfdaaf38b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_057d0573_6ac0_4c27_9e3f_3c29205fd104> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_057e7d57_aff0_49de_911a_8861d85cef40> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_07808d05_18d1_4253_96e5_58b8277347de> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_08cb807c_e626_447b_863f_e2835540e918> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_09007bc0_b5f2_4fb9_af01_caf948cf2044> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_0914449c_ef24_4372_b669_9cdd13b59fed> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_0949a7de_78dc_421d_8603_3b685cb927a3> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_0c1009ee_d84c_4b8c_bcea_756f07af1b32> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_0cd58641_824c_4851_907f_f4c3be76630c> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_0d1c0018_42e2_4506_bc3d_f53c117c1ad3> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_0d829933_29e3_4e61_b3d3_88e6b9d0d0ce> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_0e03a375_8af8_46db_88ae_a45fe2d2940f> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_0e1f2009_bf12_49d1_99f3_1422e5287d82> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_0ed18c6b_8289_44fd_a7d7_c15a8786cdc0> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_0f795e3e_c602_4577_9a43_d5a231aa1360> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_10a5fd39_06aa_4648_9e70_f962a9cb2069> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_10bbe9e9_46b6_4b5d_8b51_ed759fc21f21> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_1141d225_fe90_4230_82c6_31cab6a4e3fe> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_11501e0a_4442_4bd0_8483_7ea6dc8ba444> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_1246b120_abbe_4840_b0f8_3e4348b24a17> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_13191289_6c2b_4741_93e1_82d53bd0e703> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_1328d112_e731_4e56_b9b9_6b6cdd495cd6> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_135ab8ea_e028_439e_be64_3e0f9734ea2b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_13fea749_0b3b_4756_9c81_22cce620fc25> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_1440d010_e4c5_4597_8858_1d58cb1fb28f> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_1461e904_a2bf_4558_ad74_2706f5706b34> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_1494c1a9_00e1_40c2_a9cc_9bbf302a1cac> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_157fdf31_6387_42be_8e72_10530519214a> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_15db234d_ecaf_4715_9838_4b4ec424fb13> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_161bef57_cc59_4246_8249_19dbdae96e7b> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_1783139f_575f_4e41_a409_1e70aceced27> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_17e27c22_37e1_468c_9dd7_95e137f73e7f> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_180bd73b_0c5d_4b1f_ba12_4309c5a50d49> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_1823c7ec_e097_4cfb_ad1a_ddbe42cb904b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_18c4634c_b821_49a3_beff_5eb7515ffc40> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_18d180e4_5e3e_42f7_820c_e08951223486> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<https://w3id.org/emmo#EMMO_19608340_178c_4bfd_bd4d_0d3b935c6fec> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_19fe0747_6954_40cb_9f8f_b87498bc8e78> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_1a40459e_10d8_49b3_bb8c_c3595fb1d0bb> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+<https://w3id.org/emmo#EMMO_1a6ddb13_49ff_4305_97a1_d1458d51c066> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_1abe0ea7_2378_402f_b950_89b0795d2f45> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_1b52ee70_121e_4d8d_8419_3f97cd0bd89c> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_1b6a95fb_3df7_44c9_ad3d_419c9c5fe7cb> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_1beed5ca_2bab_425d_bbe6_db6fab6ffe64> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_1c0b22a2_be82_4fa8_9e2b_a569a625d442> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_1ce18268_dc63_42af_9113_6589331b5562> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_1cfd072d_2157_43e2_b9f6_ff1e7a708774> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+<https://w3id.org/emmo#EMMO_1daaf7b2_e7bf_4b3a_b7f6_8aa3f3c3d080> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_1e1cfc11_aa1a_44d4_a8d0_31e26deb2d19> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_1e877c70_3b01_45a8_a8f6_8ce4f6a24660> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_1efe8b96_e006_4a33_bc9a_421406cbb9f0> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_1f96db65_51df_4e8d_afd2_9c6b8bd40058> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_210e7e99_c1cf_44cc_87c7_310a10ff068b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_21abaf92_62dd_488d_9ec3_8e5e8586b8ec> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_220218b0_bbe2_489e_a68a_232e3610718e> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_2332d7a4_2fbe_4a36_a10f_5c8efcce29d6> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_2337e25c_3c60_43fc_a8f9_b11a3f974291> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_2480b72b_db8d_460f_9a5f_c2912f979046> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_251cfb4f_5c75_4778_91ed_6c8395212fd8> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_2553c342_fc28_47d8_8e19_7a98fa08f150> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_2666a7e3_2ad4_49a0_899e_329607231f4b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_268a8a97_3a6f_4022_93da_962a66827cdc> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_27ceaab7_8293_408d_a22b_ad4bf4a7bc2d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_27e8e2dd_78a5_433a_b522_a1f61a08aab4> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_29791c75_2899_47a8_bfad_fc239aa4dd2d> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_297999d6_c9e4_4262_9536_bd524d1c6e21> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_29e45c39_cc99_43f8_a545_f329f622f551> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_2a28c0dd_89b1_47ac_b81f_fccc56f39617> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_2a888cdf_ec4a_4ec5_af1c_0343372fc978> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_2b1fb71c_0eb0_445c_9be7_fb5d30ae79fd> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_2b44fb2a_ada8_46af_a961_6e534a61416d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_2bb50428_568d_46e8_b8bf_59a4c5656461> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_2d2ecd97_067f_4d0e_950c_d746b7700a31> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_2d572205_274c_414a_9564_01c3e14e3c8f> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_2d72e38c_d587_437f_98f6_f2718fb130eb> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_2dddfc30_d4e1_4e3e_a0ca_755c4d9d2cf4> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_2e46d966_9f14_4673_821e_7c7cf2957926> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_2eb10b5b_900b_44d7_af85_4de9a3729474> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_2fe8b850_9f2d_4c13_8be9_6ae2487de393> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_2ff657b6_1c9f_4335_bba2_ea4428422977> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_31252f35_c767_4b97_a877_1235076c3e13> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_31693539_435a_4b0d_9366_b01e4f294a28> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_322ce14e_9ede_4841_ad70_302b4d6c5f28> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_32e701c0_a925_49df_9829_0931b8554807> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_32eb7161_60ed_4431_8326_81a92aec088c> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_339d8e1a_f52a_42cd_8df5_57b5328b939e> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_33dc57d7_68bd_460c_a440_26a78d57ea0d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_33fd15ab_7662_4cc6_8bf6_988422efc631> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_348d39f7_6a17_49d1_9860_9b33b69b51de> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_35c29eb6_f57e_48d8_85af_854f9e926e77> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_35d2e130_6e01_41ed_94f7_00b333d46cf9> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_35d4c439_fcb6_4399_a855_a89a207b41e9> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_3674bfb6_6636_4e9d_aae1_07023ad96d61> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_36a4c1ca_5085_49ca_9e13_4c70d00c50a5> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_36a9bf69_483b_42fd_8a0c_7ac9206320bc> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_36c79456_e29c_400d_8bd3_0eedddb82652> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_36e69413_8c59_4799_946c_10b05d266e22> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+<https://w3id.org/emmo#EMMO_3733bd38_ca2b_4264_a92a_3075a1715598> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_38f31ba5_348f_4ac2_9a67_a62b5dd7aadd> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_3997e1f5_f478_4572_a030_4b8e7e5cc63a> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_39a4e2a4_d835_426d_b497_182d06e1caff> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_39c3815d_8cae_4c8f_b2ff_eeba24bec455> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_3a53b946_4dfd_4a38_bb5b_aa78d7b0db9c> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_3ab914c1_5d8d_4a6e_804b_84aa89623c48> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_3b031fa9_8623_4ea5_8b57_bcafb70c5c8b> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_3b19eab4_79be_4b02_bdaf_ecf1f0067a68> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_3c51ea74_43a4_42d5_953b_fcb43f359c73> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_3c5b33a1_4f28_41f9_b725_1994df79bf55> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_3c7f239f_e833_4a2b_98a1_c88831770c1b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_3c87fd89_b0f0_477a_86b6_d949c2b982ee> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_3d03a403_facd_48c6_b75e_7ab8b9299218> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_3d450778_fb55_40ac_b44c_c74699f677b7> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_3e7add3d_e6ed_489a_a796_8e31fef9b490> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_3f2e4ac2_8ef3_4a14_b826_60d37f15f8ee> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_3f9ae00e_810c_4518_aec2_7200e424cf68> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_3fe33e1c_2b62_4669_af92_8066cf53761d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_408a46b2_3930_46da_b936_e9ce72ffdde9> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_40ff176a_e74d_46cc_88c5_6d02fd6813a7> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_41c5f63b_f0e7_475e_bfac_a92027585979> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_421167c0_1ea5_405f_970f_a41e9cb308f9> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_4292fdcd_bbba_4d99_95c6_daa533d952ef> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_4299e344_a321_4ef2_a744_bacfcce80afc> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_42eee73b_e4d2_4a0f_b468_3d2ce0475af6> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_43e9a05d_98af_41b4_92f6_00f79a09bfce> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_443198a5_934c_44fa_b89e_28eca13b25b2> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_44549f38_809e_4d51_bb10_de31029055b9> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_449beacd_4fda_4d46_a723_d2118f4e2623> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_451ce6e1_9742_4e04_9bf8_acfcc81876f1> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_451e410e_8e0d_4a4b_9211_d6ef619296dc> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_47bf3513_4ae6_4858_9c45_76e23230d68d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_4832e353_6a2d_4deb_9a5b_96989afaff2d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_48eb64b4_2ca6_41ff_9d8c_cf2b1cb724e6> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_49267eba_5548_4163_8f36_518d65b583f9> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_49804605_c0fe_4538_abda_f70ba1dc8a5d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_499e24a5_5072_4c83_8625_fe3f96ae4a8d> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_4a1c73f1_b6f5_4d10_a3a6_5de90bac7cd0> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_4a2bf359_c47b_4aa3_9811_b59c3e1dac1e> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_4ab7fb52_cec3_4c00_90c0_5648f01e3296> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_4cf484af_082a_40f5_9f11_930bf4634482> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_4d5621e8_af7f_4aef_abd5_f905a34f62af> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_4db96fb7_e9e0_466d_942b_f6f17bfdc145> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_4e8771a0_78fc_4db9_aec7_915fb4c7c55d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_4f226cf3_6d02_4d35_8566_a9e641bc6ff3> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_4f2d1fcc_e20c_4479_9ad7_7a0480dd3e44> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_504ad89e_dd4a_4fa6_aeb6_15c8ce0cde9b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_50d6236a_7667_4883_8ae1_9bb5d190423a> rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+<https://w3id.org/emmo#EMMO_50ea1ec5_f157_41b0_b46b_a9032f17ca10> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_51645022_3a21_4fa9_a9ce_a795eebbeca7> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_51e72e5c_ab21_4d0e_ad9f_b168eca89cf4> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_51f1ba0d_e92b_4be2_9a9d_4640b16ac7ed> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_51f93d8c_57fa_4314_a68d_8d69c2609c97> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_52b8a39b_e5ff_46d3_b972_65bc43077a07> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_52fa9c76_fc42_4eca_a5c1_6095a1c9caab> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_5369d256_5866_4729_adc2_1498ee9a4959> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_53dd6f2a_f9de_4f83_b925_1bf39a4ab9a6> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_53ed8611_2cd7_4286_9ef0_36572117b963> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_54d0d0f4_d9fa_4179_a9b5_4110c49dafff> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_54dc83cb_06e1_4739_9e45_bc09cead7f48> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_55354438_7000_4284_b1b9_59d60c2261b9> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_55375713_8f92_473b_a688_b7fcc14f7797> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_555d0261_da5e_4301_b7f9_46f604a32e91> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_559ab98c_1c7d_4794_996c_8c1d8d56381c> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_571a8adb_f38f_4122_8754_044ea2490cd0> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_573dd48c_50f4_460a_aaa1_ff1512cd2a35> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_57ba1bf0_4314_432c_a9bb_6a6720c8dab5> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_57c75ca1_bf8a_42bc_85d9_58cfe38c7df2> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_5848e476_2768_4988_98f9_9053c532307b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_58b17cac_3125_4486_9b9c_8c45ac254040> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_58f76a09_205c_44f2_b237_88de54e8e001> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_5a10e288_c6a5_409a_a16a_98a2fb8be4f3> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/contrast#> .
+
+
+<https://w3id.org/emmo#EMMO_5aa0f895_1567_4239_8343_29e91a33d4c9> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_5c15f8c4_d2de_47a0_acdd_470b8dda979b> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_5d2a2443_5c1c_4239_b707_bae3cbf77fc2> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_5dc167a2_d50e_47a5_be4f_5139f3bff2ec> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_5e38e44b_a0d1_4afc_a876_95095c0a589f> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_5f334606_f67d_4f0e_acb9_eeb21cb10c66> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_60577dea_9019_4537_ac41_80b0fb563d41> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_607b00f2_812c_4aa9_9253_266d266af1fa> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_60c57607_c9e7_4e75_a3d1_7a1f1f9928e4> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_62a1601d_0d97_4103_b972_3bbc30839f91> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_62a76e62_9e17_4f2f_a42c_fc3d0df08cd9> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_6470bbfa_04a6_4360_9534_1aa18d68329b> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_648c17b7_a012_4060_a096_c76bd407804b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_64963ed6_39c9_4258_85e0_6466c4b5420c> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_64aba1e5_24b7_4140_8eb4_676c35698e79> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_64be8885_2c8a_4e84_a4fc_9d2de61b4d0d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_64e4d7b0_f07b_4328_9282_7bf9fb0c3d09> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_65411b3d_c8d3_4111_86a9_a2ce0a64c647> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_65a007dc_2550_46b0_b394_3346c67fbb69> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_65a2c5b8_e4d8_4a51_b2f8_e55effc0547d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_663859e5_add3_4c9e_96fb_c99399de278d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_6735d3ff_67f8_43b5_b5b0_240fbfab4517> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_6786b336_e982_4759_8dee_1905a4106591> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_6796ec88_e49f_4628_b28d_6559f9dd630a> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_6835537c_d294_4005_a770_ec9621f29ed1> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_69ebb235_9c5e_443d_9a3b_7042b1005f1f> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_6b7276a4_4b9d_440a_b577_0277539c0fc4> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_6dd685dd_1895_46e4_b227_be9f7d643c25> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_6e78433a_dbb9_409a_a7c0_4037f79d4ed8> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_6f17a01a_ba2a_4e59_afc0_61d0f616ac08> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_6f5af708_f825_4feb_a0d1_a8d813d3022b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_6fa1feac_c388_44cc_a721_283499d5addc> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_705f27ae_954c_4f13_98aa_18473fc52b25> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_70bbb94e_2ca7_4d73_ba01_6397f134d172> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_70da982d_1810_4b01_9630_a28e216ecd9a> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_70fe84ff_99b6_4206_a9fc_9a8931836d84> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_712f46a1_0aaa_4a41_b681_b10e1cc05233> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_7286b164_df4c_4c14_a4b5_d41ad9c121f3> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_7329967c_3972_4c99_b478_84f66436620d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_74a75cf1_3418_4244_b43c_b5db94635d42> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_76413949_896c_4363_a955_de4722c6e149> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_76bd5e44_bf5a_49f9_a517_eea5e8bcbc2d> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_7821eeb8_5e44_452b_90e9_3db03bbef241> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_79aad3fb_2e01_4626_8369_4e914893aa6d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_79fa18f3_6da9_42b9_8cc3_08d9e5c9da87> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_7a317af2_d2f7_4e8a_8fbd_aaebfb7d21cc> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_7afbed84_7593_4a23_bd88_9d9c6b04e8f6> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_7c2c9869_f6b4_4e5d_8195_4578b17add3e> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_7cb03f8e_6062_4106_9ffb_38cbe8eaa5f6> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_7cdc375d_d371_4d78_acd5_d51732f52126> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_7d77a013_1a0c_46fe_a6d8_ef6f4abb44fa> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_7e963f56_624a_4091_86ec_3b2c609e76bb> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_7ee1c29c_c453_4ad8_96d4_5103229fa60d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_7efab93d_c8fe_49c7_ba8e_d21d13b38c85> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_7f92ac53_3a89_41a4_af5c_a8ad320a7936> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_7fb7fe7e_bdf9_4eeb_adad_e384dd5285c6> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_802d3e92_8770_4f98_a289_ccaaab7fdddf> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_814b6b76_e0ca_4953_a832_d1816fb695f1> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_826bd296_d8e2_4c43_8f54_d684bf00090a> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_82a96de2_41aa_4bf7_b7ac_de1373d50160> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_846b637b_7b12_47a1_9430_0274b2f588ac> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_86726b7c_b208_4690_893e_0cc798fac974> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_8681074a_e225_4e38_b586_e85b0f43ce38> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_8785be5a_2493_4b12_8f39_31907ab11748> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_888a5dea_3b7d_4dc0_93f2_d4e345a1f903> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_88a34881_b8d0_474b_9a08_40dbd414d834> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_8910edc0_6f56_49d2_9f8f_6b0ff908f2e6> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_8944581c_64da_46a9_be29_7074f7cc8098> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_89a0c87c_0804_4013_937a_6fe234d9499c> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_8a137e9f_579c_4e28_baca_e8980eb0c3db> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_8a2a1cbc_dfc3_4e6c_b337_00ee56fd438a> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_8a8f664b_dc59_4e00_ae00_81fdf1e1d12e> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_8a9b62df_e1ee_463b_bd1c_9fd9a572e970> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_8aba9715_d542_4a79_a778_6115d2b4febd> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_8af3b008_0e32_4684_85ab_a52a8e7b6877> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_8b305b63_6fa3_44dd_9679_17eb8403a07a> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_8bb6b688_812a_4cb9_b76c_d5a058928719> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_8c537c06_8e1d_4a3b_a251_1c89bb2c4790> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_8ced4dcc_ba95_4e5f_a54d_68b928c367a0> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_8cf62c94_ae5f_4f80_8669_d5f91178db6d> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_8e52c42b_e879_4473_9fa1_4b23428b392b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_8f449738_cedb_436c_bdec_1c8e78bdb644> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_8fb6d667_f2af_482d_97a9_ec97cd81274d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_90ae56e4_d197_49b6_be1a_0049e4756606> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_90bfd475_ba4a_4065_b0c1_1f08230be252> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_92227f7f_22e9_4b19_a011_920eac3c7b75> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_92829beb_6ed4_4c88_bbd5_3bc7403e2895> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_928f6ec2_7564_4c8d_9a10_7a601fa89602> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_9380ab64_0363_4804_b13f_3a8a94119a76> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_946b5162_95b0_4801_81d4_efef43842a0d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_94c663c8_1d99_45aa_a172_93d19ea95856> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_9558cd58_9847_4a0b_936d_32ca83a827a1> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_9950720f_a0b4_40f5_92db_071a3e4bbf4b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_9953c19f_ee33_4af8_be5e_dbf6d1e33581> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_998dd3a0_c85f_4c8d_9fb8_816a93cc3bb8> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_9a50a0ae_841a_46fe_8b23_3df319b60611> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_9ac10a20_63d0_4bbd_a5d3_f00a0ad4682c> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_9b52133b_8f6c_47fb_93f1_419071db3f4b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_9b87d718_9dcc_4f7d_ad20_12c2aa4c76be> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_9c2a9899_df4a_4dc7_a28a_ab4dc498db71> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_9cb984ca_48ad_4864_b09e_50d3fff19420> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_9d799b43_e188_4047_8167_121d96b31a26> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_9e3ad976_b179_4315_b51e_7e874df583dc> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_9e49caad_b29e_4cf1_9be4_80419fd1e45c> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_9e5f464a_658c_4b34_b80d_a5f8d5ec811a> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_9e985b2c_d36d_4ab5_ab01_3290b6747757> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_9f4f4fab_80bc_44e9_81a2_b7ef07ba4011> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_9f55743f_a5e2_4a75_a68c_978c36117dec> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_9f6ec830_c59f_46aa_8a22_945ba20b6ea3> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_9ffffb55_3496_4307_82b8_a0d78fe1fcd8> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_a0a2ded8_54e8_408d_a6b0_7fd1b4d7d16d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_a1b66ab5_0b29_4b9d_823e_5aec9768517e> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_a49c2441_1e54_43f0_a1cf_2f553a23ac34> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_a592c856_4103_43cf_8635_1982a1e5d5de> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_a633c6f8_4269_4870_9b28_f5ca1783fd54> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_a8bd7094_6b40_47af_b1f4_a69d81a3afbd> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_a9a9d824_5ba1_4dac_a407_e42bf63350ca> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_aa972cc9_5d9e_47a2_abc5_00243d6b3917> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_aa987900_caf1_4ce2_82fa_6b1d6fbd2ead> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_aab6a0cc_2fbd_43ac_ac5a_b7b7b75331dc> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_abf30c80_6a0e_496e_b6dd_0439f0050fde> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_ac1a05c5_0c17_4387_bac0_683f2a86f3ed> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_ac852bf0_3251_4d6b_9e57_acbfcb5e7e08> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_ac9e518d_b403_4d8b_97e2_06f9d40bac01> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_ad0e72fc_dcaa_490d_8371_b4d814dcda2c> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_ad8b1096_4df1_44f5_a3b9_fc2ec9e7f5b1> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_add2e29d_6d87_4b78_9706_588e25557093> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_ae2d1a96_bfa1_409a_a7d2_03d69e8a125a> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_af7b627d_6528_4fdb_97df_ba4579c4bb5d> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_b1862e72_219f_4fc0_b58c_b26339f6dc88> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_b19aacfc_5f73_4c33_9456_469c1e89a53e> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_b1a64980_c524_4d48_af8f_9805570ce453> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_b1daa610_64c6_4935_94b8_a19db586a2f6> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_b35e92d7_7fa0_4661_aa5a_5cea7c8e6925> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_b3c8ba10_6bee_45e7_9416_e9019aa9f023> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_b3ddad94_ef7e_4b97_8329_9e7c788dd94d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_b4494d69_6393_4eb4_8346_7fedd4df0bc5> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_b45fbdc6_2519_4885_aa49_c56b394c3910> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_b501a8ed_ae15_4288_9d92_1026463e95cb> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_b6292331_94af_4f00_976b_ea55960c2f1c> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_b7493aee_366c_442d_8f59_49ac7aa664d7> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_b7bcff25_ffc3_474e_9ab5_01b1664bd4ba> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_b803f122_4acb_4064_9d71_c1e5fd091fc9> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_b85e4738_500c_4e1b_bbe8_9e84190485d6> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_b8d05d29_9eea_47db_a20b_0b83ceb6de93> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_b91749cd_0dec_43d1_8f77_e266c762bccd> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_b941e455_2cb1_4c11_93e3_17caa06086b4> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_b9522e56_1fac_4766_97e6_428605fabd3e> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_bafc17b5_9be4_4823_8bbe_ab4e90b6738c> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_bbca6dfa_7463_4e8d_8280_35862ff50ce0> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_bcc1e604_874d_42e3_9885_8be3dac03327> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_be8592a7_68d1_4a06_ad23_82f2b56ef926> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_be8680e5_28ec_4168_9206_d1cd33fbd458> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_bed37b1f_0479_4b61_bd49_54e25f414222> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_c01bea11_1937_4cc0_b40d_4b192fdba311> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_c0f48dc6_4a32_4d9a_a956_d68415954a8e> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_c0f72631_d7c2_434c_9c26_5c44123df682> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_c0fc29e4_0b93_4d78_83a5_220877d6301f> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_c130614a_2985_476d_a7ed_8a137847703c> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_c4017688_965b_4201_acb2_2f1caf2be760> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_c404e6d9_261d_4d2e_ab0d_ba4e05062647> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_c4bace1d_4db0_4cd3_87e9_18122bae2840> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_c58c799e_cc6c_4310_a3f1_78da70705b2a> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_c5b4c32b_74de_403d_96f2_266bec8bd0e8> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_c5ddfdba_c074_4aa4_ad6b_1ac4942d300d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_c66ad523_3937_485e_91bb_ad488ddb373f> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_c6e77b51_681b_4d04_b20d_a08f2b977470> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_c7013b53_3071_410b_a5e4_a8d266dcdfb5> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_c792cf6b_097b_4a9a_9fc8_cb693cd5fdf3> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_c7b62dd7_063a_4c2a_8504_42f7264ba83f> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_c7ee175d_4c25_45cb_b74e_71435b11b77d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_c84c6752_6d64_48cc_9500_e54a3c34898d> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations-deprecated#> .
+
+
+<https://w3id.org/emmo#EMMO_c8fe15d0_caf7_46f7_883c_0e98081987f1> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_caa63d00_80b1_4408_ac1b_cd0d23b0ec50> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_cb804456_9459_4be5_ac63_a291a872fbd0> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_cc823237_398d_4c9a_b8fa_aa157ee3e3a5> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_cd24eb82_a11c_4a31_96ea_32f870c5580a> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_cd4ca7b9_127d_41ce_81fd_bbb312263aca> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_cd9a3a58_dabc_4c46_9ea4_03ca000b2022> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_ceaaf9f7_fd11_424b_8fda_9afa186af186> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_cede9297_c60d_4487_9207_62ac963202b5> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_cf0f8f57_8a9e_410c_8fe4_a436673fa3d3> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_d01b3ee2_91a5_4ce2_95cd_f0d2c333c6d3> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_d05e7aea_7d45_412c_8724_43772ee92240> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_d162b33e_e1f5_47dc_b06f_58f35e591f45> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_d3d46e3f_20c0_4507_9076_2c849ada490a> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_d43546df_7fd7_44d5_9d7c_0f2bf56cefe3> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_d43af210_f854_4432_a891_ce3022e3b558> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_d4c95fa1_5bda_4063_a22d_62c81fcea284> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_d67ee67e_4fac_4676_82c9_aec361dba698> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_d7788d1a_020d_4c78_85a1_13563fcec168> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_d78b940d_4e2a_4a46_816b_da89029adc19> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_d893d373_b579_4867_841e_1c2b31a8d2c6> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_d8d2144e_5c8d_455d_a643_5caf4d8d9df8> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_d9589ed2_5304_48b3_9795_11bf44e64e9b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_d95ff9c8_e43f_4701_a761_f2ed601eb61d> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_da27d905_beb6_44ea_a330_a2dd9c17b263> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_db49de28_6993_459c_8562_ef861cc0a815> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_db99b1e5_2f34_467b_a784_d104946d9f00> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_dba27ca1_33c9_4443_a912_1519ce4c39ec> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_dc57d998_23db_4d8e_b2cd_f346b195b846> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_dc6e40f6_5b6c_473b_a715_d36622ada5ad> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_dd8301d8_affa_4b1d_8db8_7b9d0a1f2ee7> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_ddecfff6_d3a1_4972_b9e9_3d0ca11a3a0b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_e04884d9_eda6_487e_93d5_7722d7eda96b> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_e1097637_70d2_4895_973f_2396f04fa204> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_e12dcfa4_c9f1_4546_9a12_8457c052e6ba> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_e1c65ca8_6fed_4859_b320_5f14928e8464> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_e1f718c7_27b6_49fa_af01_9ece7c79b654> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_e3850f08_8e79_454b_9d83_c517cab42857> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_e4f66254_7312_4de5_a86a_6e0808baaaab> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_e62012fb_1b8c_45c7_b092_2178dcc455ae> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_e701ec30_c993_48bf_8f29_fb10664065e5> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_e7848014_ad79_422d_be02_74df892f7c11> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_e7aac247_31d6_4b2e_9fd2_e842b1b7ccac> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_e94a9156_fb6c_4e16_88ee_829ac9933155> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_e95b9f89_3ffd_4ea5_b682_97c4cc191a8d> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/structural#> .
+
+
+<https://w3id.org/emmo#EMMO_e999f9e0_7d63_4564_9028_07246580a267> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_e99aec47_9ae6_4a1d_bddd_b87bb456c52a> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_e9d65041_d87d_4b04_9fe9_1eed8f9c0370> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_ea00dafc_ac92_4e67_aa65_ce5a29e77fcf> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_ea5a4079_dbca_4ae7_80f4_415643f95257> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_ea67caa5_2609_4e91_98ae_81103f2d5c25> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_ea7724fe_ba5d_4201_865e_761cb6fe9f99> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_eaef29bd_bd79_4de1_b192_4fdc9016730b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_eaf4640d_651d_4cbe_a315_3d2dc5df3b35> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_eb3518bf_f799_4f9e_8c3e_ce59af11453b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_eb3a768e_d53e_4be9_a23b_0714833c36de> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_eb3ffec6_3d69_4633_a3b1_088ad53cb00b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_eb50c9cb_9576_4a61_95ec_f81fb8218187> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_ebc8c324_8e7a_4b09_bcb5_306e0c461d24> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_ebc9e62c_5dc4_44db_9060_7923740bdf78> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_ec2472ae_cf4a_46a5_8555_1556f5a6c3c5> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_ed257e78_8b59_44c3_9d61_06c261184f55> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_edcb3871_900f_407f_912e_89f96d3e28de> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_edf72228_e040_4edc_8b46_78b2a47c72d7> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_ee0466e4_780d_4236_8281_ace7ad3fc5d2> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_ee518694_9a11_41e5_ada2_8c68c62c2993> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_ee73c4f1_1405_44af_abf5_d06f2e71ed03> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_ef2d83f4_1f8a_4c11_aa62_1ea7a0cbd837> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_f09e1d0a_07ce_4121_8c89_5bd67b7e8116> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_f0fec2df_41f0_4412_b28a_592858c065f0> rdfs:isDefinedBy <https://w3id.org/emmo/reference/data#> .
+
+
+<https://w3id.org/emmo#EMMO_f1027c92_b145_48c7_aa42_3d831a6f2039> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_f1503598_03af_4fec_a860_ebc77aa92832> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_f1ee5c02_5cc0_45ba_a09a_2e6319f75fc8> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_f22abf74_4538_4f50_ab85_09908cdda707> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_f275e4e9_062b_4ca4_a679_4f26ec0a48ae> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_f37fc69b_d6fd_44de_9c66_3c70b2efb7f4> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_f42a0e95_c130_4a69_9660_6bfdbb897d4a> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_f53f45f2_c354_417c_a904_a2606ad584d7> rdfs:isDefinedBy <https://w3id.org/emmo/reference/workflow#> .
+
+
+<https://w3id.org/emmo#EMMO_f68858dd_64f4_4877_b7fb_70d04fbe5bab> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/persistence#> .
+
+
+<https://w3id.org/emmo#EMMO_f702bad4_fc77_41f0_a26d_79f6444fd4f3> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_f722a7a9_864d_4896_a331_f90141f90a0a> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_f76884f7_964e_488e_9bb7_1b2453e9e817> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_f7f41d20_eabb_4bcb_9a16_0436851fcd5c> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_f84b1b92_1dc8_4146_99f0_b03cd53e455b> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_f8bd64d5_5d3e_4ad4_a46e_c30714fecb7f> rdfs:isDefinedBy <https://w3id.org/emmo/reference/symbolic#> .
+
+
+<https://w3id.org/emmo#EMMO_f93fe78b_9646_4a15_b88b_1c93686a764d> rdfs:isDefinedBy <https://w3id.org/emmo/reference/persholistic#> .
+
+
+<https://w3id.org/emmo#EMMO_fa595892_070d_455e_9459_06c97179c080> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#EMMO_fb294e8d_603c_4fe5_bd71_8f4d152b2fb5> rdfs:isDefinedBy <https://w3id.org/emmo/disciplines/computerscience#> .
+
+
+<https://w3id.org/emmo#EMMO_fcae603e_aa6e_4940_9fa1_9f0909cabf3b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/holistic#> .
+
+
+<https://w3id.org/emmo#EMMO_fd1b5969_4b86_4423_910b_41260edf8e97> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/semiotics#> .
+
+
+<https://w3id.org/emmo#EMMO_fdfa43cd_1f48_4d82_ac49_685fe894558f> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/mereocausality#> .
+
+
+<https://w3id.org/emmo#EMMO_fe1b173e_b3ce_403d_9d90_230a334eebf9> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_fe527062_5869_46af_a351_f81d0ca18fad> rdfs:isDefinedBy <https://w3id.org/emmo/reference/agency#> .
+
+
+<https://w3id.org/emmo#EMMO_fe63194f_7c04_4dbd_a244_524b38b6699b> rdfs:isDefinedBy <https://w3id.org/emmo/perspectives/reductionistic#> .
+
+
+<https://w3id.org/emmo#OWL2DLRestrictedAxiom> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#OWLRL2DLAxioms> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#conceptualisation> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#contact> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#dbpediaReference> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#definition> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#elucidation> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#etymology> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#illustration> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#note> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+<https://w3id.org/emmo#wikipediaReference> rdfs:isDefinedBy <https://w3id.org/emmo/foundation/annotations#> .
+
+
+:Configuration rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:DataCacheConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:DataResourceStrategy rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:Dictionary rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:DictionaryKey rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:DictionaryValue rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:Filter rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:FilterConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:FilterStrategy rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:FunctionConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:FunctionStrategy rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:GenericConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:KeyValuePair rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:MappingConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:MappingStrategy rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:Pipeline rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:ResourceConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:SessionUpdate rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:Strategy rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:TransformationConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:TransformationStrategy rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:TripleStoreConfig rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:accessKey rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:accessRights rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:accessService rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:accessUrl rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:agraphHost rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:agraphPassword rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:agraphPort rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:agraphUser rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:cacheDir rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:condition rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:configuration rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:description rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:downloadUrl rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:due rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:expireTime rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:filterType rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:functionType rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:hasDictionaryKey rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasDictionaryValue rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasFilter rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasFilterConfigurationData rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasFirstFilter rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasId rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasImplementation rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasKeyValuePair rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasLastFilter rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasNextFilter rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/pipeline#> .
+
+
+:hasProperty rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:hasPypiPackageName rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:hasPythonFunctionName rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:hasPythonModuleName rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:hasPythonPackageName rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:hashType rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:license rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:limit rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:mappingType rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:mediaType rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:name rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:prefixes rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:priority rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:publisher rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:query rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:repositoryName rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:secret rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:tag rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:transformationType rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+:triples rdfs:isDefinedBy <https://w3id.org/emmo/domain/oteio/oteapi#> .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

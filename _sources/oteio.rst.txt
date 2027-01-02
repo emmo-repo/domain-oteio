@@ -1,0 +1,2703 @@
+
+===============
+Reference Index
+===============
+
+
+
+Oteio
+=====
+
+
+See :doc:`about` for the metadata of this ontology.
+
+
+
+.. _oteio-classes:
+
+Classes
+-------
+
+.. raw:: html
+
+   <div id="Configuration"></div>
+
+
+Configuration
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">https://w3id.org/emmo/domain/oteio#Configuration</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Configuration</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A dictionary that configures a filter.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Dictionary' onclick="if(!document.getElementById('Dictionary')){window.location.href='https://w3id.org/emmo/domain/oteio#Dictionary'; return false;}">Dictionary</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Subclasses</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">FilterConfig</a>, <a href='#MappingConfig' onclick="if(!document.getElementById('MappingConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingConfig'; return false;}">MappingConfig</a>, <a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a>, <a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a>, <a href='#TripleStoreConfig' onclick="if(!document.getElementById('TripleStoreConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TripleStoreConfig'; return false;}">TripleStoreConfig</a>, <a href='#FunctionConfig' onclick="if(!document.getElementById('FunctionConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FunctionConfig'; return false;}">FunctionConfig</a>, <a href='#GenericConfig' onclick="if(!document.getElementById('GenericConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#GenericConfig'; return false;}">GenericConfig</a>, <a href='#DataCacheConfig' onclick="if(!document.getElementById('DataCacheConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#DataCacheConfig'; return false;}">DataCacheConfig</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="DataCacheConfig"></div>
+   <div id="None"></div>
+
+DataCacheConfig
+^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#DataCacheConfig' onclick="if(!document.getElementById('DataCacheConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#DataCacheConfig'; return false;}">https://w3id.org/emmo/domain/oteio#DataCacheConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="DataResourceStrategy"></div>
+
+
+DataResourceStrategy
+^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#DataResourceStrategy' onclick="if(!document.getElementById('DataResourceStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#DataResourceStrategy'; return false;}">https://w3id.org/emmo/domain/oteio#DataResourceStrategy</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">DataResourceStrategy</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Strategy' onclick="if(!document.getElementById('Strategy')){window.location.href='https://w3id.org/emmo/domain/oteio#Strategy'; return false;}">Strategy</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="Dictionary"></div>
+
+
+Dictionary
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#Dictionary' onclick="if(!document.getElementById('Dictionary')){window.location.href='https://w3id.org/emmo/domain/oteio#Dictionary'; return false;}">https://w3id.org/emmo/domain/oteio#Dictionary</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Dictionary</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A dataset that is built up of key-value pairs.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a'>Dataset</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Subclasses</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='#hasKeyValuePair' onclick="if(!document.getElementById('hasKeyValuePair')){window.location.href='https://w3id.org/emmo/domain/oteio#hasKeyValuePair'; return false;}">hasKeyValuePair</a> some <a href='#KeyValuePair' onclick="if(!document.getElementById('KeyValuePair')){window.location.href='https://w3id.org/emmo/domain/oteio#KeyValuePair'; return false;}">KeyValuePair</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="DictionaryKey"></div>
+
+
+DictionaryKey
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#DictionaryKey' onclick="if(!document.getElementById('DictionaryKey')){window.location.href='https://w3id.org/emmo/domain/oteio#DictionaryKey'; return false;}">https://w3id.org/emmo/domain/oteio#DictionaryKey</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">DictionaryKey</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The key in a configuration key-value pair.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_50d6236a_7667_4883_8ae1_9bb5d190423a'>Datum</a>, <a href='https://w3id.org/emmo#EMMO_50ea1ec5_f157_41b0_b46b_a9032f17ca10'>String</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="DictionaryValue"></div>
+
+
+DictionaryValue
+^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#DictionaryValue' onclick="if(!document.getElementById('DictionaryValue')){window.location.href='https://w3id.org/emmo/domain/oteio#DictionaryValue'; return false;}">https://w3id.org/emmo/domain/oteio#DictionaryValue</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">DictionaryValue</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The value in a configuration key-value pair.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_50d6236a_7667_4883_8ae1_9bb5d190423a'>Datum</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="Filter"></div>
+
+
+Filter
+^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#Filter' onclick="if(!document.getElementById('Filter')){window.location.href='https://w3id.org/emmo/domain/oteio#Filter'; return false;}">https://w3id.org/emmo/domain/oteio#Filter</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Filter</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A step in a pipeline.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_9f6ec830_c59f_46aa_8a22_945ba20b6ea3'>TaskTile</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo#EMMO_c4bace1d_4db0_4cd3_87e9_18122bae2840'>hasOutput</a> some <a href='#SessionUpdate' onclick="if(!document.getElementById('SessionUpdate')){window.location.href='https://w3id.org/emmo/domain/oteio#SessionUpdate'; return false;}">SessionUpdate</a></li><li>https://w3id.org/emmo/perspectives/manufacturing#<a href='https://w3id.org/emmo#EMMO_36e69413_8c59_4799_946c_10b05d266e22'>EMMO_36e69413_8c59_4799_946c_10b05d266e22</a> some <a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></li><li><a href='#hasImplementation' onclick="if(!document.getElementById('hasImplementation')){window.location.href='https://w3id.org/emmo/domain/oteio#hasImplementation'; return false;}">hasImplementation</a> some <a href='#Strategy' onclick="if(!document.getElementById('Strategy')){window.location.href='https://w3id.org/emmo/domain/oteio#Strategy'; return false;}">Strategy</a></li><li>Inverse(<a href='https://w3id.org/emmo#EMMO_8e52c42b_e879_4473_9fa1_4b23428b392b'>hasRole</a>) some <a href='#Pipeline' onclick="if(!document.getElementById('Pipeline')){window.location.href='https://w3id.org/emmo/domain/oteio#Pipeline'; return false;}">Pipeline</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="FilterConfig"></div>
+
+
+FilterConfig
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">https://w3id.org/emmo/domain/oteio#FilterConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="FilterStrategy"></div>
+
+
+FilterStrategy
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#FilterStrategy' onclick="if(!document.getElementById('FilterStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterStrategy'; return false;}">https://w3id.org/emmo/domain/oteio#FilterStrategy</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">FilterStrategy</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Strategy' onclick="if(!document.getElementById('Strategy')){window.location.href='https://w3id.org/emmo/domain/oteio#Strategy'; return false;}">Strategy</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="FunctionConfig"></div>
+
+
+FunctionConfig
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#FunctionConfig' onclick="if(!document.getElementById('FunctionConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FunctionConfig'; return false;}">https://w3id.org/emmo/domain/oteio#FunctionConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="FunctionStrategy"></div>
+
+
+FunctionStrategy
+^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#FunctionStrategy' onclick="if(!document.getElementById('FunctionStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#FunctionStrategy'; return false;}">https://w3id.org/emmo/domain/oteio#FunctionStrategy</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">FunctionStrategy</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Strategy' onclick="if(!document.getElementById('Strategy')){window.location.href='https://w3id.org/emmo/domain/oteio#Strategy'; return false;}">Strategy</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="GenericConfig"></div>
+
+
+GenericConfig
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#GenericConfig' onclick="if(!document.getElementById('GenericConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#GenericConfig'; return false;}">https://w3id.org/emmo/domain/oteio#GenericConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="KeyValuePair"></div>
+
+
+KeyValuePair
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#KeyValuePair' onclick="if(!document.getElementById('KeyValuePair')){window.location.href='https://w3id.org/emmo/domain/oteio#KeyValuePair'; return false;}">https://w3id.org/emmo/domain/oteio#KeyValuePair</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">KeyValuePair</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">A key-value pair in a configuration.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a'>Dataset</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='#hasDictionaryValue' onclick="if(!document.getElementById('hasDictionaryValue')){window.location.href='https://w3id.org/emmo/domain/oteio#hasDictionaryValue'; return false;}">hasDictionaryValue</a> exactly 1 <a href='#DictionaryValue' onclick="if(!document.getElementById('DictionaryValue')){window.location.href='https://w3id.org/emmo/domain/oteio#DictionaryValue'; return false;}">DictionaryValue</a></li><li><a href='#hasDictionaryKey' onclick="if(!document.getElementById('hasDictionaryKey')){window.location.href='https://w3id.org/emmo/domain/oteio#hasDictionaryKey'; return false;}">hasDictionaryKey</a> exactly 1 <a href='#DictionaryKey' onclick="if(!document.getElementById('DictionaryKey')){window.location.href='https://w3id.org/emmo/domain/oteio#DictionaryKey'; return false;}">DictionaryKey</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="MappingConfig"></div>
+
+
+MappingConfig
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#MappingConfig' onclick="if(!document.getElementById('MappingConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingConfig'; return false;}">https://w3id.org/emmo/domain/oteio#MappingConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="MappingStrategy"></div>
+
+
+MappingStrategy
+^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#MappingStrategy' onclick="if(!document.getElementById('MappingStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingStrategy'; return false;}">https://w3id.org/emmo/domain/oteio#MappingStrategy</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">MappingStrategy</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Strategy' onclick="if(!document.getElementById('Strategy')){window.location.href='https://w3id.org/emmo/domain/oteio#Strategy'; return false;}">Strategy</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="Pipeline"></div>
+
+
+Pipeline
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#Pipeline' onclick="if(!document.getElementById('Pipeline')){window.location.href='https://w3id.org/emmo/domain/oteio#Pipeline'; return false;}">https://w3id.org/emmo/domain/oteio#Pipeline</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Pipeline</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">An OTEAPI pipeline consisting of a set of strategies sharing.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_64963ed6_39c9_4258_85e0_6466c4b5420c'>Workflow</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='#hasFilter' onclick="if(!document.getElementById('hasFilter')){window.location.href='https://w3id.org/emmo/domain/oteio#hasFilter'; return false;}">hasFilter</a> some <a href='#Filter' onclick="if(!document.getElementById('Filter')){window.location.href='https://w3id.org/emmo/domain/oteio#Filter'; return false;}">Filter</a></li><li><a href='#hasFirstFilter' onclick="if(!document.getElementById('hasFirstFilter')){window.location.href='https://w3id.org/emmo/domain/oteio#hasFirstFilter'; return false;}">hasBeginFilter</a> exactly 1 <a href='#Filter' onclick="if(!document.getElementById('Filter')){window.location.href='https://w3id.org/emmo/domain/oteio#Filter'; return false;}">Filter</a></li><li><a href='#hasLastFilter' onclick="if(!document.getElementById('hasLastFilter')){window.location.href='https://w3id.org/emmo/domain/oteio#hasLastFilter'; return false;}">hasEndFilter</a> exactly 1 <a href='#Filter' onclick="if(!document.getElementById('Filter')){window.location.href='https://w3id.org/emmo/domain/oteio#Filter'; return false;}">Filter</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+.. note::
+
+
+   The aim of a pipeline is to connect a data consumer with data sources.
+
+
+
+.. raw:: html
+
+   <div id="ResourceConfig"></div>
+
+
+ResourceConfig
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">https://w3id.org/emmo/domain/oteio#ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="SessionUpdate"></div>
+
+
+SessionUpdate
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#SessionUpdate' onclick="if(!document.getElementById('SessionUpdate')){window.location.href='https://w3id.org/emmo/domain/oteio#SessionUpdate'; return false;}">https://w3id.org/emmo/domain/oteio#SessionUpdate</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a'>Dataset</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="Strategy"></div>
+
+
+Strategy
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#Strategy' onclick="if(!document.getElementById('Strategy')){window.location.href='https://w3id.org/emmo/domain/oteio#Strategy'; return false;}">https://w3id.org/emmo/domain/oteio#Strategy</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">Strategy</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Implementation of a filter.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_65411b3d_c8d3_4111_86a9_a2ce0a64c647'>Program</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Subclasses</span></td>
+    <td class="element-table-value"><a href='#MappingStrategy' onclick="if(!document.getElementById('MappingStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingStrategy'; return false;}">MappingStrategy</a>, <a href='#DataResourceStrategy' onclick="if(!document.getElementById('DataResourceStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#DataResourceStrategy'; return false;}">DataResourceStrategy</a>, <a href='#FunctionStrategy' onclick="if(!document.getElementById('FunctionStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#FunctionStrategy'; return false;}">FunctionStrategy</a>, <a href='#FilterStrategy' onclick="if(!document.getElementById('FilterStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterStrategy'; return false;}">FilterStrategy</a>, <a href='#TransformationStrategy' onclick="if(!document.getElementById('TransformationStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationStrategy'; return false;}">TransformationStrategy</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="TransformationConfig"></div>
+
+
+TransformationConfig
+^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">https://w3id.org/emmo/domain/oteio#TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="TransformationStrategy"></div>
+
+
+TransformationStrategy
+^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#TransformationStrategy' onclick="if(!document.getElementById('TransformationStrategy')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationStrategy'; return false;}">https://w3id.org/emmo/domain/oteio#TransformationStrategy</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">TransformationStrategy</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Strategy' onclick="if(!document.getElementById('Strategy')){window.location.href='https://w3id.org/emmo/domain/oteio#Strategy'; return false;}">Strategy</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="TripleStoreConfig"></div>
+
+
+TripleStoreConfig
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-class">Class</span>
+  <table class="element-table entity-class">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#TripleStoreConfig' onclick="if(!document.getElementById('TripleStoreConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TripleStoreConfig'; return false;}">https://w3id.org/emmo/domain/oteio#TripleStoreConfig</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subClassOf</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+.. _oteio-object-properties:
+
+Object Properties
+-----------------
+
+.. raw:: html
+
+   <div id="accessKey"></div>
+
+
+accessKey
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#accessKey' onclick="if(!document.getElementById('accessKey')){window.location.href='https://w3id.org/emmo/domain/oteio#accessKey'; return false;}">https://w3id.org/emmo/domain/oteio#accessKey</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#DataCacheConfig' onclick="if(!document.getElementById('DataCacheConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#DataCacheConfig'; return false;}">DataCacheConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="accessRights"></div>
+
+
+accessRights
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#accessRights' onclick="if(!document.getElementById('accessRights')){window.location.href='https://w3id.org/emmo/domain/oteio#accessRights'; return false;}">https://w3id.org/emmo/domain/oteio#accessRights</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='http://purl.org/dc/terms/accessRights'>accessRights</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="accessService"></div>
+
+
+accessService
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#accessService' onclick="if(!document.getElementById('accessService')){window.location.href='https://w3id.org/emmo/domain/oteio#accessService'; return false;}">https://w3id.org/emmo/domain/oteio#accessService</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='http://www.w3.org/ns/dcat#accessService'>accessService</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="accessUrl"></div>
+
+
+accessUrl
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#accessUrl' onclick="if(!document.getElementById('accessUrl')){window.location.href='https://w3id.org/emmo/domain/oteio#accessUrl'; return false;}">https://w3id.org/emmo/domain/oteio#accessUrl</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='http://www.w3.org/ns/dcat#accessUrl'>accessUrl</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="agraphHost"></div>
+
+
+agraphHost
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#agraphHost' onclick="if(!document.getElementById('agraphHost')){window.location.href='https://w3id.org/emmo/domain/oteio#agraphHost'; return false;}">https://w3id.org/emmo/domain/oteio#agraphHost</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TripleStoreConfig' onclick="if(!document.getElementById('TripleStoreConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TripleStoreConfig'; return false;}">TripleStoreConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="agraphPassword"></div>
+
+
+agraphPassword
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#agraphPassword' onclick="if(!document.getElementById('agraphPassword')){window.location.href='https://w3id.org/emmo/domain/oteio#agraphPassword'; return false;}">https://w3id.org/emmo/domain/oteio#agraphPassword</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TripleStoreConfig' onclick="if(!document.getElementById('TripleStoreConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TripleStoreConfig'; return false;}">TripleStoreConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="agraphPort"></div>
+
+
+agraphPort
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#agraphPort' onclick="if(!document.getElementById('agraphPort')){window.location.href='https://w3id.org/emmo/domain/oteio#agraphPort'; return false;}">https://w3id.org/emmo/domain/oteio#agraphPort</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TripleStoreConfig' onclick="if(!document.getElementById('TripleStoreConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TripleStoreConfig'; return false;}">TripleStoreConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="agraphUser"></div>
+
+
+agraphUser
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#agraphUser' onclick="if(!document.getElementById('agraphUser')){window.location.href='https://w3id.org/emmo/domain/oteio#agraphUser'; return false;}">https://w3id.org/emmo/domain/oteio#agraphUser</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TripleStoreConfig' onclick="if(!document.getElementById('TripleStoreConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TripleStoreConfig'; return false;}">TripleStoreConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="cacheDir"></div>
+
+
+cacheDir
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#cacheDir' onclick="if(!document.getElementById('cacheDir')){window.location.href='https://w3id.org/emmo/domain/oteio#cacheDir'; return false;}">https://w3id.org/emmo/domain/oteio#cacheDir</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#DataCacheConfig' onclick="if(!document.getElementById('DataCacheConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#DataCacheConfig'; return false;}">DataCacheConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="condition"></div>
+
+
+condition
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#condition' onclick="if(!document.getElementById('condition')){window.location.href='https://w3id.org/emmo/domain/oteio#condition'; return false;}">https://w3id.org/emmo/domain/oteio#condition</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">FilterConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="configuration"></div>
+
+
+configuration
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#configuration' onclick="if(!document.getElementById('configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#configuration'; return false;}">https://w3id.org/emmo/domain/oteio#configuration</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">FilterConfig</a>, <a href='#FunctionConfig' onclick="if(!document.getElementById('FunctionConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FunctionConfig'; return false;}">FunctionConfig</a>, <a href='#GenericConfig' onclick="if(!document.getElementById('GenericConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#GenericConfig'; return false;}">GenericConfig</a>, <a href='#MappingConfig' onclick="if(!document.getElementById('MappingConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingConfig'; return false;}">MappingConfig</a>, <a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a>, <a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="description"></div>
+
+
+description
+^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#description' onclick="if(!document.getElementById('description')){window.location.href='https://w3id.org/emmo/domain/oteio#description'; return false;}">https://w3id.org/emmo/domain/oteio#description</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">FilterConfig</a>, <a href='#FunctionConfig' onclick="if(!document.getElementById('FunctionConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FunctionConfig'; return false;}">FunctionConfig</a>, <a href='#GenericConfig' onclick="if(!document.getElementById('GenericConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#GenericConfig'; return false;}">GenericConfig</a>, <a href='#MappingConfig' onclick="if(!document.getElementById('MappingConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingConfig'; return false;}">MappingConfig</a>, <a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a>, <a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="downloadUrl"></div>
+
+
+downloadUrl
+^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#downloadUrl' onclick="if(!document.getElementById('downloadUrl')){window.location.href='https://w3id.org/emmo/domain/oteio#downloadUrl'; return false;}">https://w3id.org/emmo/domain/oteio#downloadUrl</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='http://www.w3.org/ns/dcat#downloadUrl'>downloadUrl</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="due"></div>
+
+
+due
+^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#due' onclick="if(!document.getElementById('due')){window.location.href='https://w3id.org/emmo/domain/oteio#due'; return false;}">https://w3id.org/emmo/domain/oteio#due</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="expireTime"></div>
+
+
+expireTime
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#expireTime' onclick="if(!document.getElementById('expireTime')){window.location.href='https://w3id.org/emmo/domain/oteio#expireTime'; return false;}">https://w3id.org/emmo/domain/oteio#expireTime</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#DataCacheConfig' onclick="if(!document.getElementById('DataCacheConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#DataCacheConfig'; return false;}">DataCacheConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="filterType"></div>
+
+
+filterType
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#filterType' onclick="if(!document.getElementById('filterType')){window.location.href='https://w3id.org/emmo/domain/oteio#filterType'; return false;}">https://w3id.org/emmo/domain/oteio#filterType</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">FilterConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="functionType"></div>
+
+
+functionType
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#functionType' onclick="if(!document.getElementById('functionType')){window.location.href='https://w3id.org/emmo/domain/oteio#functionType'; return false;}">https://w3id.org/emmo/domain/oteio#functionType</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#FunctionConfig' onclick="if(!document.getElementById('FunctionConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FunctionConfig'; return false;}">FunctionConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasFirstFilter"></div>
+   <div id="hasBeginFilter"></div>
+
+hasBeginFilter
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasFirstFilter' onclick="if(!document.getElementById('hasFirstFilter')){window.location.href='https://w3id.org/emmo/domain/oteio#hasFirstFilter'; return false;}">https://w3id.org/emmo/domain/oteio#hasFirstFilter</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasBeginFilter</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The first executed filter in a pipeline.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_fe63194f_7c04_4dbd_a244_524b38b6699b'>hasBeginTile</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasDictionaryKey"></div>
+
+
+hasDictionaryKey
+^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasDictionaryKey' onclick="if(!document.getElementById('hasDictionaryKey')){window.location.href='https://w3id.org/emmo/domain/oteio#hasDictionaryKey'; return false;}">https://w3id.org/emmo/domain/oteio#hasDictionaryKey</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasDictionaryKey</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Relates a configuration key-value pair to its key.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#KeyValuePair' onclick="if(!document.getElementById('KeyValuePair')){window.location.href='https://w3id.org/emmo/domain/oteio#KeyValuePair'; return false;}">KeyValuePair</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='#DictionaryKey' onclick="if(!document.getElementById('DictionaryKey')){window.location.href='https://w3id.org/emmo/domain/oteio#DictionaryKey'; return false;}">DictionaryKey</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasDictionaryValue"></div>
+
+
+hasDictionaryValue
+^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasDictionaryValue' onclick="if(!document.getElementById('hasDictionaryValue')){window.location.href='https://w3id.org/emmo/domain/oteio#hasDictionaryValue'; return false;}">https://w3id.org/emmo/domain/oteio#hasDictionaryValue</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasDictionaryValue</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Relates a configuration key-value pair to its value.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#KeyValuePair' onclick="if(!document.getElementById('KeyValuePair')){window.location.href='https://w3id.org/emmo/domain/oteio#KeyValuePair'; return false;}">KeyValuePair</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='#DictionaryValue' onclick="if(!document.getElementById('DictionaryValue')){window.location.href='https://w3id.org/emmo/domain/oteio#DictionaryValue'; return false;}">DictionaryValue</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasLastFilter"></div>
+   <div id="hasEndFilter"></div>
+
+hasEndFilter
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasLastFilter' onclick="if(!document.getElementById('hasLastFilter')){window.location.href='https://w3id.org/emmo/domain/oteio#hasLastFilter'; return false;}">https://w3id.org/emmo/domain/oteio#hasLastFilter</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasEndFilter</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The last executed filter in a pipeline.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_c0f48dc6_4a32_4d9a_a956_d68415954a8e'>hasEndTile</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasFilter"></div>
+
+
+hasFilter
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasFilter' onclick="if(!document.getElementById('hasFilter')){window.location.href='https://w3id.org/emmo/domain/oteio#hasFilter'; return false;}">https://w3id.org/emmo/domain/oteio#hasFilter</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasFilter</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Relates a pipeline to its filters</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_65a2c5b8_e4d8_4a51_b2f8_e55effc0547d'>hasTemporalTile</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasImplementation"></div>
+
+
+hasImplementation
+^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasImplementation' onclick="if(!document.getElementById('hasImplementation')){window.location.href='https://w3id.org/emmo/domain/oteio#hasImplementation'; return false;}">https://w3id.org/emmo/domain/oteio#hasImplementation</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasImplementation</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">An implementation of a task.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_8e52c42b_e879_4473_9fa1_4b23428b392b'>hasRole</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_4299e344_a321_4ef2_a744_bacfcce80afc'>Task</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo#EMMO_8681074a_e225_4e38_b586_e85b0f43ce38'>Software</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasKeyValuePair"></div>
+
+
+hasKeyValuePair
+^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasKeyValuePair' onclick="if(!document.getElementById('hasKeyValuePair')){window.location.href='https://w3id.org/emmo/domain/oteio#hasKeyValuePair'; return false;}">https://w3id.org/emmo/domain/oteio#hasKeyValuePair</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasKeyValuePair</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Relates a configuration to one of its underlying key-value pairs.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe'>hasSpatialTile</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#Dictionary' onclick="if(!document.getElementById('Dictionary')){window.location.href='https://w3id.org/emmo/domain/oteio#Dictionary'; return false;}">Dictionary</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='#KeyValuePair' onclick="if(!document.getElementById('KeyValuePair')){window.location.href='https://w3id.org/emmo/domain/oteio#KeyValuePair'; return false;}">KeyValuePair</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasNextFilter"></div>
+
+
+hasNextFilter
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasNextFilter' onclick="if(!document.getElementById('hasNextFilter')){window.location.href='https://w3id.org/emmo/domain/oteio#hasNextFilter'; return false;}">https://w3id.org/emmo/domain/oteio#hasNextFilter</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasNextFilter</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">The subsequent filter to be executed in the pipeline.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo#EMMO_499e24a5_5072_4c83_8625_fe3f96ae4a8d'>precedes</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasProperty"></div>
+
+
+hasProperty
+^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">https://w3id.org/emmo/domain/oteio#hasProperty</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hashType"></div>
+
+
+hashType
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hashType' onclick="if(!document.getElementById('hashType')){window.location.href='https://w3id.org/emmo/domain/oteio#hashType'; return false;}">https://w3id.org/emmo/domain/oteio#hashType</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#DataCacheConfig' onclick="if(!document.getElementById('DataCacheConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#DataCacheConfig'; return false;}">DataCacheConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="license"></div>
+
+
+license
+^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#license' onclick="if(!document.getElementById('license')){window.location.href='https://w3id.org/emmo/domain/oteio#license'; return false;}">https://w3id.org/emmo/domain/oteio#license</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="limit"></div>
+
+
+limit
+^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#limit' onclick="if(!document.getElementById('limit')){window.location.href='https://w3id.org/emmo/domain/oteio#limit'; return false;}">https://w3id.org/emmo/domain/oteio#limit</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">FilterConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="mappingType"></div>
+
+
+mappingType
+^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#mappingType' onclick="if(!document.getElementById('mappingType')){window.location.href='https://w3id.org/emmo/domain/oteio#mappingType'; return false;}">https://w3id.org/emmo/domain/oteio#mappingType</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#MappingConfig' onclick="if(!document.getElementById('MappingConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingConfig'; return false;}">MappingConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="mediaType"></div>
+
+
+mediaType
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#mediaType' onclick="if(!document.getElementById('mediaType')){window.location.href='https://w3id.org/emmo/domain/oteio#mediaType'; return false;}">https://w3id.org/emmo/domain/oteio#mediaType</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='http://www.w3.org/ns/dcat#mediaType'>mediaType</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="name"></div>
+
+
+name
+^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#name' onclick="if(!document.getElementById('name')){window.location.href='https://w3id.org/emmo/domain/oteio#name'; return false;}">https://w3id.org/emmo/domain/oteio#name</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="prefixes"></div>
+
+
+prefixes
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#prefixes' onclick="if(!document.getElementById('prefixes')){window.location.href='https://w3id.org/emmo/domain/oteio#prefixes'; return false;}">https://w3id.org/emmo/domain/oteio#prefixes</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#MappingConfig' onclick="if(!document.getElementById('MappingConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingConfig'; return false;}">MappingConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="priority"></div>
+
+
+priority
+^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#priority' onclick="if(!document.getElementById('priority')){window.location.href='https://w3id.org/emmo/domain/oteio#priority'; return false;}">https://w3id.org/emmo/domain/oteio#priority</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="publisher"></div>
+
+
+publisher
+^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#publisher' onclick="if(!document.getElementById('publisher')){window.location.href='https://w3id.org/emmo/domain/oteio#publisher'; return false;}">https://w3id.org/emmo/domain/oteio#publisher</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#ResourceConfig' onclick="if(!document.getElementById('ResourceConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#ResourceConfig'; return false;}">ResourceConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="query"></div>
+
+
+query
+^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#query' onclick="if(!document.getElementById('query')){window.location.href='https://w3id.org/emmo/domain/oteio#query'; return false;}">https://w3id.org/emmo/domain/oteio#query</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#FilterConfig' onclick="if(!document.getElementById('FilterConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#FilterConfig'; return false;}">FilterConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="repositoryName"></div>
+
+
+repositoryName
+^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#repositoryName' onclick="if(!document.getElementById('repositoryName')){window.location.href='https://w3id.org/emmo/domain/oteio#repositoryName'; return false;}">https://w3id.org/emmo/domain/oteio#repositoryName</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TripleStoreConfig' onclick="if(!document.getElementById('TripleStoreConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TripleStoreConfig'; return false;}">TripleStoreConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="secret"></div>
+
+
+secret
+^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#secret' onclick="if(!document.getElementById('secret')){window.location.href='https://w3id.org/emmo/domain/oteio#secret'; return false;}">https://w3id.org/emmo/domain/oteio#secret</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="tag"></div>
+
+
+tag
+^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#tag' onclick="if(!document.getElementById('tag')){window.location.href='https://w3id.org/emmo/domain/oteio#tag'; return false;}">https://w3id.org/emmo/domain/oteio#tag</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#DataCacheConfig' onclick="if(!document.getElementById('DataCacheConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#DataCacheConfig'; return false;}">DataCacheConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="transformationType"></div>
+
+
+transformationType
+^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#transformationType' onclick="if(!document.getElementById('transformationType')){window.location.href='https://w3id.org/emmo/domain/oteio#transformationType'; return false;}">https://w3id.org/emmo/domain/oteio#transformationType</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#TransformationConfig' onclick="if(!document.getElementById('TransformationConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#TransformationConfig'; return false;}">TransformationConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="triples"></div>
+
+
+triples
+^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#triples' onclick="if(!document.getElementById('triples')){window.location.href='https://w3id.org/emmo/domain/oteio#triples'; return false;}">https://w3id.org/emmo/domain/oteio#triples</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='#hasProperty' onclick="if(!document.getElementById('hasProperty')){window.location.href='https://w3id.org/emmo/domain/oteio#hasProperty'; return false;}">hasProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#MappingConfig' onclick="if(!document.getElementById('MappingConfig')){window.location.href='https://w3id.org/emmo/domain/oteio#MappingConfig'; return false;}">MappingConfig</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2000/01/rdf-schema#Resource'>Resource</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+.. _oteio-data-properties:
+
+Data Properties
+---------------
+
+.. raw:: html
+
+   <div id="hasFilterConfigurationData"></div>
+
+
+hasFilterConfigurationData
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-data-property">Data property</span>
+  <table class="element-table entity-data-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasFilterConfigurationData' onclick="if(!document.getElementById('hasFilterConfigurationData')){window.location.href='https://w3id.org/emmo/domain/oteio#hasFilterConfigurationData'; return false;}">https://w3id.org/emmo/domain/oteio#hasFilterConfigurationData</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasFilterConfigurationData</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Assigns configuration data of filter</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#DatatypeProperty'>DatatypeProperty</a>, <a href='https://w3id.org/emmo#b6292331_94af_4f00_976b_ea55960c2f1c'>b6292331_94af_4f00_976b_ea55960c2f1c</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='#Configuration' onclick="if(!document.getElementById('Configuration')){window.location.href='https://w3id.org/emmo/domain/oteio#Configuration'; return false;}">Configuration</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasId"></div>
+
+
+hasId
+^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-data-property">Data property</span>
+  <table class="element-table entity-data-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasId' onclick="if(!document.getElementById('hasId')){window.location.href='https://w3id.org/emmo/domain/oteio#hasId'; return false;}">https://w3id.org/emmo/domain/oteio#hasId</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasId</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">elucidation</span></td>
+    <td class="element-table-value">Assigns an searchable id to a concept.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#DatatypeProperty'>DatatypeProperty</a>, <a href='https://w3id.org/emmo#EMMO_23b579e1_8088_45b5_9975_064014026c42'>symbolValue</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasPypiPackageName"></div>
+
+
+hasPypiPackageName
+^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-data-property">Data property</span>
+  <table class="element-table entity-data-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasPypiPackageName' onclick="if(!document.getElementById('hasPypiPackageName')){window.location.href='https://w3id.org/emmo/domain/oteio#hasPypiPackageName'; return false;}">https://w3id.org/emmo/domain/oteio#hasPypiPackageName</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasPypiPackageName</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#DatatypeProperty'>DatatypeProperty</a>, <a href='http://www.w3.org/2002/07/owl#topDataProperty'>topDataProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#string'>xsd:string</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasPythonFunctionName"></div>
+
+
+hasPythonFunctionName
+^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-data-property">Data property</span>
+  <table class="element-table entity-data-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasPythonFunctionName' onclick="if(!document.getElementById('hasPythonFunctionName')){window.location.href='https://w3id.org/emmo/domain/oteio#hasPythonFunctionName'; return false;}">https://w3id.org/emmo/domain/oteio#hasPythonFunctionName</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasPythonFunctionName</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#DatatypeProperty'>DatatypeProperty</a>, <a href='http://www.w3.org/2002/07/owl#topDataProperty'>topDataProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#string'>xsd:string</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasPythonModuleName"></div>
+
+
+hasPythonModuleName
+^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-data-property">Data property</span>
+  <table class="element-table entity-data-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasPythonModuleName' onclick="if(!document.getElementById('hasPythonModuleName')){window.location.href='https://w3id.org/emmo/domain/oteio#hasPythonModuleName'; return false;}">https://w3id.org/emmo/domain/oteio#hasPythonModuleName</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasPythonModuleName</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#DatatypeProperty'>DatatypeProperty</a>, <a href='http://www.w3.org/2002/07/owl#topDataProperty'>topDataProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#string'>xsd:string</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="hasPythonPackageName"></div>
+
+
+hasPythonPackageName
+^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-data-property">Data property</span>
+  <table class="element-table entity-data-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#hasPythonPackageName' onclick="if(!document.getElementById('hasPythonPackageName')){window.location.href='https://w3id.org/emmo/domain/oteio#hasPythonPackageName'; return false;}">https://w3id.org/emmo/domain/oteio#hasPythonPackageName</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">hasPythonPackageName</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#DatatypeProperty'>DatatypeProperty</a>, <a href='http://www.w3.org/2002/07/owl#topDataProperty'>topDataProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#string'>xsd:string</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
