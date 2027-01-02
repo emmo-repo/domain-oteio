@@ -5,7 +5,9 @@
     <uri name="https://w3id.org/emmo/domain/oteio/0.3.0/pipeline"       uri="./pipeline.ttl"/>
     <uri name="https://w3id.org/emmo/domain/oteio/0.3.0/oteapi"         uri="./oteapi.ttl"/>
 
-    <uri name="https://w3id.org/emmo/domain/oteio/0.3.0/dependencies"   uri="./oteio-dependencies.ttl"/>
+    <!--
+        <uri name="https://w3id.org/emmo/domain/oteio/0.3.0/dependencies"   uri="./oteio-dependencies.ttl"/>
+    -->
 
   </group>
 </catalog>
